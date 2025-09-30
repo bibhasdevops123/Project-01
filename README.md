@@ -520,14 +520,12 @@ mvn test
 
 ## 🛠️ Author & Community
 
-This project is maintained by **[Harshhaa](https://github.com/NotHarshhaa)** 💡.
+This project is maintained by **Bibhas Dutta** 💡.
 Your feedback and contributions are welcome!
 
 📧 **Connect with me:**
-- **GitHub**: [@NotHarshhaa](https://github.com/NotHarshhaa)
-- **Blog**: [ProDevOpsGuy](https://blog.prodevopsguy.xyz)
-- **Telegram Community**: [Join Here](https://t.me/prodevopsguy)
-- **LinkedIn**: [Harshhaa Vardhan Reddy](https://www.linkedin.com/in/harshhaa-vardhan-reddy/)
+- **GitHub**: [@bibhasdevops123](https://github.com/bibhasdevops123) 
+- **LinkedIn**: [Bibhas Dutta](www.linkedin.com/in/bibhasduttadevops/)
 
 ---
 
@@ -538,9 +536,3 @@ If you found this project helpful, please consider:
 - **Sharing** it with your network
 - **Contributing** to its improvement
 
-### 📢 Stay Connected
-
-![Follow Me](https://imgur.com/2j7GSPs.png)
-
-> [!Important]
-> This documentation is continuously evolving. For the latest updates, please check the repository regularly.
